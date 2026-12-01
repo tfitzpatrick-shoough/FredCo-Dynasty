@@ -2,7 +2,7 @@ import { weeklyCycle } from "../../lib/weekly-cycle.mjs";
 import { snapshot, store, reportKey } from "../../lib/store.mjs";
 import { syncLeague, eastern, reportDue } from "../../lib/engine.mjs";
 import { buildReport } from "../../lib/report.mjs";
-import { specialPlans, buildSpecial, specialKey } from "../../lib/specials.mjs";
+import { specialCycle } from "../../lib/special-editor.mjs";
 export default async () => {
   const now = new Date(),
     local = eastern(now),
@@ -66,25 +66,7 @@ export default async () => {
         }
       }
     }
-    // Reuse the existing sync schedule; immutable per-season/draft special-edition keys.
-    const plans = specialPlans(next, now);
-    const existing = plans.length
-      ? new Set(
-          (await s.list({ prefix: "reports/special-" })).blobs.map(
-            (b) => b.key,
-          ),
-        )
-      : new Set();
-    for (const plan of plans) {
-      const key = specialKey(plan.id);
-      if (existing.has(key)) continue;
-      try {
-        await s.set(key, buildSpecial(next, plan, now), { onlyIfNew: true });
-        console.log("Published special " + plan.id);
-      } catch (e) {
-        console.error("Special edition " + plan.id + " deferred", e);
-      }
-    }
+    try { await specialCycle(s, next, now); } catch (e) { console.error("Special edition held", e.message); }
     console.log("Synced " + active + " Week " + final);
     return new Response("Synced " + active + " Week " + final);
   } catch (err) {
