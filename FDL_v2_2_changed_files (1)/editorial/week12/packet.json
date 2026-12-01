@@ -1,0 +1,1658 @@
+{
+  "year": "2026",
+  "week": 12,
+  "league": "1312450168351641600",
+  "verifiedAt": "2026-12-01T13:15:30.152Z",
+  "rosterDesk": [
+    {
+      "id": 1,
+      "weeklyOptimal": "186.30",
+      "actual": "152.14",
+      "seasonMaxPF": "2292.96",
+      "usedFAAB": -18,
+      "starterMVP": [
+        "Bijan Robinson",
+        "205.50"
+      ],
+      "roster": [
+        "Jayden Daniels",
+        "Jarquez Hunter",
+        "Will Shipley",
+        "Brock Bowers",
+        "Rome Odunze",
+        "Brian Thomas Jr.",
+        "Malik Nabers",
+        "Kirk Cousins",
+        "Oronde Gadsden",
+        "Ollie Gordon II",
+        "Matthew Golden",
+        "Ashton Jeanty",
+        "Efton Chism III",
+        "Drew Allar",
+        "Oscar Delp",
+        "Brenen Thompson",
+        "Deshaun Watson",
+        "Christian McCaffrey",
+        "Lamar Jackson",
+        "Tee Higgins",
+        "Tyler Bass",
+        "Drake London",
+        "Chris Olave",
+        "Garrett Wilson",
+        "Michael Mayer",
+        "Parker Washington",
+        "Bijan Robinson",
+        "Keaton Mitchell",
+        "Denver Broncos",
+        "Tampa Bay Buccaneers"
+      ]
+    },
+    {
+      "id": 2,
+      "weeklyOptimal": "90.70",
+      "actual": "67.50",
+      "seasonMaxPF": "1377.64",
+      "usedFAAB": 0,
+      "starterMVP": [
+        "Drake Maye",
+        "160.60"
+      ],
+      "roster": [
+        "Drake Maye",
+        "Braelon Allen",
+        "MarShawn Lloyd",
+        "Ja'Tavion Sanders",
+        "Jalen McMillan",
+        "Ladd McConkey",
+        "Tyrone Tracy Jr.",
+        "Jack Bech",
+        "Quinshon Judkins",
+        "DJ Uiagalelei",
+        "Theo Wease Jr.",
+        "Omar Cooper Jr.",
+        "Malachi Fields",
+        "Jadarian Price",
+        "Nicholas Singleton",
+        "Kaytron Allen",
+        "Cooper Kupp",
+        "Harrison Butker",
+        "Mike Gesicki",
+        "Najee Harris",
+        "Pat Freiermuth",
+        "Josh Downs",
+        "Jordan Addison",
+        "Washington Commanders"
+      ]
+    },
+    {
+      "id": 3,
+      "weeklyOptimal": "182.52",
+      "actual": "155.32",
+      "seasonMaxPF": "2021.06",
+      "usedFAAB": 33,
+      "starterMVP": [
+        "Javonte Williams",
+        "209.20"
+      ],
+      "roster": [
+        "J.J. McCarthy",
+        "Blake Corum",
+        "Xavier Legette",
+        "Cam Skattebo",
+        "Elic Ayomanor",
+        "Emeka Egbuka",
+        "Elijah Arroyo",
+        "Josh Cuevas",
+        "Makai Lemon",
+        "Matt Hibner",
+        "Emmett Johnson",
+        "Davante Adams",
+        "Derrick Henry",
+        "Hunter Henry",
+        "Courtland Sutton",
+        "T.J. Hockenson",
+        "David Montgomery",
+        "Justin Jefferson",
+        "Justin Herbert",
+        "Jaylen Waddle",
+        "Rashod Bateman",
+        "Javonte Williams",
+        "Evan McPherson",
+        "Jake Ferguson",
+        "Jameson Williams",
+        "Cameron Dicker",
+        "Malik Davis",
+        "DeMario Douglas",
+        "Aaron Rodgers",
+        "Seattle Seahawks"
+      ]
+    },
+    {
+      "id": 4,
+      "weeklyOptimal": "124.96",
+      "actual": "113.56",
+      "seasonMaxPF": "1636.56",
+      "usedFAAB": 21,
+      "starterMVP": [
+        "Dak Prescott",
+        "263.30"
+      ],
+      "roster": [
+        "Xavier Hutchinson",
+        "Troy Franklin",
+        "Devaughn Vele",
+        "Dylan Sampson",
+        "Quinn Ewers",
+        "Gunnar Helm",
+        "Trevor Etienne",
+        "Dohnte Meyers",
+        "Taylen Green",
+        "Garrett Nussmeier",
+        "Chris Boswell",
+        "Brandin Cooks",
+        "Marcus Mariota",
+        "Dak Prescott",
+        "Chris Godwin Jr.",
+        "James Conner",
+        "Samaje Perine",
+        "Calvin Ridley",
+        "Mark Andrews",
+        "Deebo Samuel Sr.",
+        "Justice Hill",
+        "Devin Singletary",
+        "Tua Tagovailoa",
+        "Michael Pittman Jr.",
+        "Colby Parkinson",
+        "Justin Fields",
+        "Joshua Palmer",
+        "Tyquan Thornton",
+        "Anthony Richardson Sr.",
+        "Quentin Johnston",
+        "Cleveland Browns"
+      ]
+    },
+    {
+      "id": 5,
+      "weeklyOptimal": "77.76",
+      "actual": "52.76",
+      "seasonMaxPF": "1547.99",
+      "usedFAAB": 100,
+      "starterMVP": [
+        "Joe Burrow",
+        "271.34"
+      ],
+      "roster": [
+        "Jayden Reed",
+        "Rashee Rice",
+        "Keon Coleman",
+        "Kaleb Johnson",
+        "TreVeyon Henderson",
+        "Isaac TeSlaa",
+        "Kyle Williams",
+        "Demarcus Robinson",
+        "David Njoku",
+        "Kendrick Bourne",
+        "Jason Sanders",
+        "Josh Jacobs",
+        "Daniel Jones",
+        "Ashton Dulin",
+        "Joe Burrow",
+        "Brandon Aiyuk",
+        "Jordan Love",
+        "J.K. Dobbins",
+        "Tutu Atwell",
+        "Pierre Strong Jr.",
+        "Romeo Doubs",
+        "Kenneth Walker III",
+        "Brian Robinson Jr.",
+        "Tucker Kraft",
+        "Indianapolis Colts",
+        "Pittsburgh Steelers"
+      ]
+    },
+    {
+      "id": 6,
+      "weeklyOptimal": "268.04",
+      "actual": "246.64",
+      "seasonMaxPF": "2399.40",
+      "usedFAAB": 89,
+      "starterMVP": [
+        "Jahmyr Gibbs",
+        "304.40"
+      ],
+      "roster": [
+        "Cam Little",
+        "Riley Leonard",
+        "Tai Felton",
+        "Tyler Warren",
+        "Luther Burden III",
+        "CJ Daniels",
+        "Ja'Kobi Lane",
+        "Josh Cameron",
+        "Kaelon Black",
+        "Carson Wentz",
+        "Jacoby Brissett",
+        "Tyreek Hill",
+        "Ka'imi Fairbairn",
+        "Josh Allen",
+        "Kyler Murray",
+        "Terry McLaurin",
+        "Gardner Minshew II",
+        "DeVonta Smith",
+        "Amon-Ra St. Brown",
+        "Chuba Hubbard",
+        "Cade Otton",
+        "Wan'Dale Robinson",
+        "James Cook III",
+        "Christian Watson",
+        "Chig Okonkwo",
+        "Jahmyr Gibbs",
+        "Chase Brown",
+        "Zay Flowers",
+        "Houston Texans",
+        "Minnesota Vikings"
+      ]
+    },
+    {
+      "id": 7,
+      "weeklyOptimal": "161.98",
+      "actual": "111.70",
+      "seasonMaxPF": "1587.14",
+      "usedFAAB": 40,
+      "starterMVP": [
+        "Jonathan Taylor",
+        "188.00"
+      ],
+      "roster": [
+        "Chris Rodriguez Jr.",
+        "Dalton Kincaid",
+        "Joe Milton",
+        "Bo Nix",
+        "Xavier Worthy",
+        "Roman Wilson",
+        "Ricky Pearsall",
+        "Jaylen Wright",
+        "Jaydon Blue",
+        "Terrance Ferguson",
+        "Jalen Milroe",
+        "Travis Hunter",
+        "Jacory Croskey-Merritt",
+        "Chimere Dike",
+        "LeQuint Allen Jr.",
+        "KeAndre Lambert-Smith",
+        "Ty Simpson",
+        "Demond Claiborne",
+        "Chris Brazzell II",
+        "Zavion Thomas",
+        "Drew Stevens",
+        "Keenan Allen",
+        "Matthew Stafford",
+        "Saquon Barkley",
+        "Sam Darnold",
+        "DK Metcalf",
+        "Jonathan Taylor",
+        "Ja'Marr Chase",
+        "Isiah Pacheco",
+        "Baltimore Ravens",
+        "Green Bay Packers"
+      ]
+    },
+    {
+      "id": 8,
+      "weeklyOptimal": "189.54",
+      "actual": "160.74",
+      "seasonMaxPF": "1999.56",
+      "usedFAAB": 0,
+      "starterMVP": [
+        "Brock Purdy",
+        "225.16"
+      ],
+      "roster": [
+        "Sam LaPorta",
+        "Jake Bates",
+        "Jonathon Brooks",
+        "Raheim Sanders",
+        "Woody Marks",
+        "Omarion Hampton",
+        "Jaxson Dart",
+        "Tre' Harris",
+        "Elijah Sarratt",
+        "KC Concepcion Jr.",
+        "Antonio Williams",
+        "Cade Klubnik",
+        "Chris Bell",
+        "Justin Joly",
+        "Dalton Schultz",
+        "Jakobi Meyers",
+        "Jerry Jeudy",
+        "D'Andre Swift",
+        "Mac Jones",
+        "Travis Etienne Jr.",
+        "Nico Collins",
+        "Trey McBride",
+        "Rachaad White",
+        "George Pickens",
+        "Brock Purdy",
+        "Jaylen Warren",
+        "Zach Charbonnet",
+        "C.J. Stroud",
+        "Los Angeles Chargers",
+        "Los Angeles Rams"
+      ]
+    },
+    {
+      "id": 9,
+      "weeklyOptimal": "145.06",
+      "actual": "136.26",
+      "seasonMaxPF": "1708.56",
+      "usedFAAB": 100,
+      "starterMVP": [
+        "Caleb Williams",
+        "149.98"
+      ],
+      "roster": [
+        "Michael Wilson",
+        "Michael Penix Jr.",
+        "Caleb Williams",
+        "Malik Washington",
+        "Sione Vaki",
+        "Ryan Flournoy",
+        "Corey Kiner",
+        "Jalen Royals",
+        "Harold Fannin Jr.",
+        "Will Howard",
+        "Jaylin Noel",
+        "Jordan Watkins",
+        "Fernando Mendoza",
+        "Germie Bernard",
+        "Denzel Boston",
+        "J'Mari Taylor",
+        "Eli Stowers",
+        "Seth McGowan",
+        "Dominic Zvada",
+        "Darren Waller",
+        "Mack Hollins",
+        "Mason Rudolph",
+        "Juwan Johnson",
+        "Kenny Gainwell",
+        "Rhamondre Stevenson",
+        "Noah Gray",
+        "Isaiah Likely",
+        "Dontayvion Wicks",
+        "Tyjae Spears",
+        "New York Jets"
+      ]
+    },
+    {
+      "id": 10,
+      "weeklyOptimal": "151.54",
+      "actual": "130.74",
+      "seasonMaxPF": "1762.62",
+      "usedFAAB": 42,
+      "starterMVP": [
+        "Tyler Shough",
+        "163.42"
+      ],
+      "roster": [
+        "Tre Tucker",
+        "Brandon Aubrey",
+        "Kimani Vidal",
+        "Jayden Higgins",
+        "RJ Harvey",
+        "Pat Bryant",
+        "Kyle McCord",
+        "Tory Horton",
+        "Mason Taylor",
+        "Cam Ward",
+        "Tetairoa McMillan",
+        "Kyle Monangai",
+        "Tyler Shough",
+        "Myles Price",
+        "Carnell Tate",
+        "Kenyon Sadiq",
+        "Skyler Bell",
+        "Barion Brown",
+        "Travis Kelce",
+        "Jason Myers",
+        "Alvin Kamara",
+        "Aaron Jones Sr.",
+        "Baker Mayfield",
+        "DJ Moore",
+        "Dallas Goedert",
+        "Drew Lock",
+        "Rico Dowdle",
+        "Jordan Mason",
+        "Rashid Shaheed",
+        "Tank Dell",
+        "Buffalo Bills"
+      ]
+    },
+    {
+      "id": 11,
+      "weeklyOptimal": "157.34",
+      "actual": "142.54",
+      "seasonMaxPF": "1676.86",
+      "usedFAAB": 100,
+      "starterMVP": [
+        "Trevor Lawrence",
+        "203.12"
+      ],
+      "roster": [
+        "Bucky Irving",
+        "AJ Barner",
+        "Marvin Harrison Jr.",
+        "Jalen Coker",
+        "Will Reichard",
+        "Colston Loveland",
+        "Carson Beck",
+        "Jordyn Tyson",
+        "Jeremiyah Love",
+        "Caleb Douglas",
+        "Reggie Virgil",
+        "Mike Washington Jr.",
+        "Ted Hurst III",
+        "Kevin Coleman Jr.",
+        "Jonah Coleman",
+        "De'Zhaun Stribling",
+        "Eli Raridon",
+        "Jalon Daniels",
+        "Harrison Wallace III",
+        "Geno Smith",
+        "Trevor Lawrence",
+        "Simi Fehoko",
+        "Zonovan Knight",
+        "Alec Pierce",
+        "Malik Willis",
+        "Greg Dulcich",
+        "De'Von Achane",
+        "Darnell Washington",
+        "Jacksonville Jaguars"
+      ]
+    },
+    {
+      "id": 12,
+      "weeklyOptimal": "175.78",
+      "actual": "139.18",
+      "seasonMaxPF": "2270.48",
+      "usedFAAB": 10,
+      "starterMVP": [
+        "Jaxon Smith-Njigba",
+        "246.96"
+      ],
+      "roster": [
+        "Isaiah Davis",
+        "Audric Estime",
+        "Adonai Mitchell",
+        "Bhayshul Tuten",
+        "Shedeur Sanders",
+        "Konata Mumpfield",
+        "Max Klare",
+        "Adam Randall",
+        "Zachariah Branch",
+        "Cyrus Allen",
+        "Mike Evans",
+        "Stefon Diggs",
+        "Jared Goff",
+        "Patrick Mahomes",
+        "George Kittle",
+        "A.J. Brown",
+        "Tony Pollard",
+        "Matt Gay",
+        "CeeDee Lamb",
+        "Jalen Hurts",
+        "Kyle Pitts Sr.",
+        "Tyler Allgeier",
+        "Khalil Shakir",
+        "Kyren Williams",
+        "Breece Hall",
+        "Bryce Young",
+        "Brenton Strange",
+        "Jaxon Smith-Njigba",
+        "Puka Nacua",
+        "Kayshon Boutte",
+        "New York Giants"
+      ]
+    }
+  ],
+  "teams": [
+    {
+      "id": 6,
+      "name": "Allen and The Chipmunks",
+      "priorPower": 1,
+      "record": "LWWWWWWWWWWW",
+      "pf": "2096.62",
+      "pa": "1494.98",
+      "power": 1,
+      "expected": "10.45",
+      "wins": 11,
+      "ties": 0,
+      "ppg": "174.72",
+      "history": [
+        145.28,
+        198.02,
+        171.78,
+        153.2,
+        226.28,
+        151.02,
+        156.28,
+        144.62,
+        154.6,
+        194.54,
+        154.36,
+        246.64
+      ]
+    },
+    {
+      "id": 12,
+      "name": "DoobKnowsBall",
+      "priorPower": 2,
+      "record": "LWLWWWWWWWWW",
+      "pf": "1944.08",
+      "pa": "1415.02",
+      "power": 2,
+      "expected": "9.91",
+      "wins": 10,
+      "ties": 0,
+      "ppg": "162.01",
+      "history": [
+        144.36,
+        174.64,
+        145.54,
+        194.3,
+        168.64,
+        171.34,
+        176.34,
+        151.1,
+        137.48,
+        188.34,
+        152.82,
+        139.18
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Greatest Show on Sleeper",
+      "priorPower": 4,
+      "record": "WLWLWLWWWWWL",
+      "pf": "1836.74",
+      "pa": "1650.96",
+      "power": 3,
+      "expected": "8.91",
+      "wins": 8,
+      "ties": 0,
+      "ppg": "153.06",
+      "history": [
+        165.9,
+        145.48,
+        136.46,
+        155.1,
+        162.5,
+        147.94,
+        143.74,
+        129.48,
+        161.64,
+        177.2,
+        150.56,
+        160.74
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Watsons Massage Therapist",
+      "priorPower": 5,
+      "record": "WWWLWLLWLWWW",
+      "pf": "1611.22",
+      "pa": "1493.88",
+      "power": 5,
+      "expected": "6.55",
+      "wins": 8,
+      "ties": 0,
+      "ppg": "134.27",
+      "history": [
+        180.2,
+        116.08,
+        129.04,
+        127.68,
+        163.64,
+        91.7,
+        134.36,
+        114.08,
+        108.68,
+        145.54,
+        144.9,
+        155.32
+      ]
+    },
+    {
+      "id": 1,
+      "name": "The TRUZZ Fund",
+      "priorPower": 3,
+      "record": "LWWWWWLLWWLL",
+      "pf": "1904.68",
+      "pa": "1590.00",
+      "power": 4,
+      "expected": "9.27",
+      "wins": 7,
+      "ties": 0,
+      "ppg": "158.72",
+      "history": [
+        164.12,
+        114.54,
+        180.3,
+        178.4,
+        200.86,
+        157.52,
+        153.42,
+        124.68,
+        188.4,
+        153.84,
+        136.46,
+        152.14
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Fernandolorians ",
+      "priorPower": 7,
+      "record": "WLWWLWLWWLLW",
+      "pf": "1441.50",
+      "pa": "1569.24",
+      "power": 7,
+      "expected": "4.55",
+      "wins": 7,
+      "ties": 0,
+      "ppg": "120.13",
+      "history": [
+        111.48,
+        86.34,
+        127.88,
+        147.72,
+        135.28,
+        127.7,
+        106.84,
+        112.08,
+        135.84,
+        124.76,
+        89.32,
+        136.26
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Shough My Tet-Tates",
+      "priorPower": 6,
+      "record": "LLWWLWLLLLWW",
+      "pf": "1451.04",
+      "pa": "1562.24",
+      "power": 6,
+      "expected": "5.45",
+      "wins": 5,
+      "ties": 0,
+      "ppg": "120.92",
+      "history": [
+        79.54,
+        151.56,
+        154.78,
+        164.62,
+        34.94,
+        151.44,
+        107.26,
+        109.46,
+        107.92,
+        105.08,
+        153.7,
+        130.74
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Wake Me Up When 2028 Ends",
+      "priorPower": 9,
+      "record": "WWLLLLLLLWWL",
+      "pf": "1406.28",
+      "pa": "1542.64",
+      "power": 8,
+      "expected": "4.00",
+      "wins": 4,
+      "ties": 0,
+      "ppg": "117.19",
+      "history": [
+        148.16,
+        157.54,
+        133.08,
+        119.7,
+        93.14,
+        118.7,
+        89.18,
+        100.6,
+        84.9,
+        137.62,
+        110.1,
+        113.56
+      ]
+    },
+    {
+      "id": 11,
+      "name": "MARVS CARDS ",
+      "priorPower": 10,
+      "record": "WLLLWLWLLLLW",
+      "pf": "1371.52",
+      "pa": "1612.26",
+      "power": 9,
+      "expected": "3.82",
+      "wins": 4,
+      "ties": 0,
+      "ppg": "114.29",
+      "history": [
+        131.22,
+        71.28,
+        109.14,
+        113.14,
+        112.12,
+        119.12,
+        131.7,
+        111.8,
+        123.98,
+        81.6,
+        123.88,
+        142.54
+      ]
+    },
+    {
+      "id": 5,
+      "name": "⬇️",
+      "priorPower": 8,
+      "record": "LLLWLLWWWLLL",
+      "pf": "1358.84",
+      "pa": "1525.14",
+      "power": 10,
+      "expected": "4.18",
+      "wins": 4,
+      "ties": 0,
+      "ppg": "113.24",
+      "history": [
+        108.34,
+        114.08,
+        122.26,
+        142.5,
+        108.58,
+        146,
+        120.94,
+        170.2,
+        127.82,
+        97.46,
+        47.9,
+        52.76
+      ]
+    },
+    {
+      "id": 7,
+      "name": "magg58",
+      "priorPower": 11,
+      "record": "LWLLLWWLLLLL",
+      "pf": "1286.02",
+      "pa": "1615.72",
+      "power": 11,
+      "expected": "2.73",
+      "wins": 3,
+      "ties": 0,
+      "ppg": "107.17",
+      "history": [
+        110.44,
+        147.3,
+        132.54,
+        96.54,
+        103.44,
+        108.56,
+        108.08,
+        103.76,
+        97.9,
+        82.06,
+        83.7,
+        111.7
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Mini is a bitch",
+      "priorPower": 12,
+      "record": "WLLLLLLLLLLL",
+      "pf": "1133.44",
+      "pa": "1769.90",
+      "power": 12,
+      "expected": "2.18",
+      "wins": 1,
+      "ties": 0,
+      "ppg": "94.45",
+      "history": [
+        90.8,
+        72.2,
+        120.24,
+        108.96,
+        124.06,
+        79.4,
+        111.04,
+        125.16,
+        73.56,
+        65.52,
+        95,
+        67.5
+      ]
+    }
+  ],
+  "games": [
+    [
+      {
+        "id": 4,
+        "name": "Wake Me Up When 2028 Ends",
+        "points": "113.56",
+        "stars": [
+          [
+            "Dak Prescott",
+            25.54
+          ],
+          [
+            "Anthony Richardson Sr.",
+            16.92
+          ],
+          [
+            "Deebo Samuel Sr.",
+            13.9
+          ]
+        ]
+      },
+      {
+        "id": 12,
+        "name": "DoobKnowsBall",
+        "points": "139.18",
+        "stars": [
+          [
+            "Jaxon Smith-Njigba",
+            23.3
+          ],
+          [
+            "CeeDee Lamb",
+            16.9
+          ],
+          [
+            "Jared Goff",
+            15.82
+          ]
+        ]
+      }
+    ],
+    [
+      {
+        "id": 6,
+        "name": "Allen and The Chipmunks",
+        "points": "246.64",
+        "stars": [
+          [
+            "Jahmyr Gibbs",
+            45.7
+          ],
+          [
+            "Chuba Hubbard",
+            42
+          ],
+          [
+            "DeVonta Smith",
+            37.5
+          ]
+        ]
+      },
+      {
+        "id": 8,
+        "name": "Greatest Show on Sleeper",
+        "points": "160.74",
+        "stars": [
+          [
+            "D'Andre Swift",
+            25.7
+          ],
+          [
+            "C.J. Stroud",
+            24.54
+          ],
+          [
+            "Omarion Hampton",
+            18.9
+          ]
+        ]
+      }
+    ],
+    [
+      {
+        "id": 2,
+        "name": "Mini is a bitch",
+        "points": "67.50",
+        "stars": [
+          [
+            "Malachi Fields",
+            22
+          ],
+          [
+            "Washington Commanders",
+            20
+          ],
+          [
+            "Braelon Allen",
+            7.9
+          ]
+        ]
+      },
+      {
+        "id": 10,
+        "name": "Shough My Tet-Tates",
+        "points": "130.74",
+        "stars": [
+          [
+            "Cam Ward",
+            24.42
+          ],
+          [
+            "Carnell Tate",
+            18.1
+          ],
+          [
+            "Kyle Monangai",
+            15.4
+          ]
+        ]
+      }
+    ],
+    [
+      {
+        "id": 5,
+        "name": "⬇️",
+        "points": "52.76",
+        "stars": [
+          [
+            "Joe Burrow",
+            19.14
+          ],
+          [
+            "Jason Sanders",
+            11
+          ],
+          [
+            "Jordan Love",
+            8.62
+          ]
+        ]
+      },
+      {
+        "id": 9,
+        "name": "Fernandolorians ",
+        "points": "136.26",
+        "stars": [
+          [
+            "Rhamondre Stevenson",
+            40
+          ],
+          [
+            "Caleb Williams",
+            25.3
+          ],
+          [
+            "New York Jets",
+            14
+          ]
+        ]
+      }
+    ],
+    [
+      {
+        "id": 1,
+        "name": "The TRUZZ Fund",
+        "points": "152.14",
+        "stars": [
+          [
+            "Bijan Robinson",
+            25.3
+          ],
+          [
+            "Michael Mayer",
+            18.3
+          ],
+          [
+            "Christian McCaffrey",
+            16.6
+          ]
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Watsons Massage Therapist",
+        "points": "155.32",
+        "stars": [
+          [
+            "Javonte Williams",
+            31.8
+          ],
+          [
+            "T.J. Hockenson",
+            18.3
+          ],
+          [
+            "Emmett Johnson",
+            17.6
+          ]
+        ]
+      }
+    ],
+    [
+      {
+        "id": 7,
+        "name": "magg58",
+        "points": "111.70",
+        "stars": [
+          [
+            "Jonathan Taylor",
+            31.4
+          ],
+          [
+            "Chris Rodriguez Jr.",
+            21.8
+          ],
+          [
+            "Sam Darnold",
+            15.04
+          ]
+        ]
+      },
+      {
+        "id": 11,
+        "name": "MARVS CARDS ",
+        "points": "142.54",
+        "stars": [
+          [
+            "Bucky Irving",
+            28.7
+          ],
+          [
+            "Jalen Coker",
+            25.2
+          ],
+          [
+            "Greg Dulcich",
+            17.8
+          ]
+        ]
+      }
+    ]
+  ],
+  "bench": [
+    [
+      "Joe Milton",
+      "magg58",
+      30.74
+    ],
+    [
+      "Pittsburgh Steelers",
+      "⬇️",
+      29
+    ],
+    [
+      "Blake Corum",
+      "Watsons Massage Therapist",
+      27.5
+    ],
+    [
+      "Rome Odunze",
+      "The TRUZZ Fund",
+      23.7
+    ],
+    [
+      "Bryce Young",
+      "DoobKnowsBall",
+      20.16
+    ],
+    [
+      "Deshaun Watson",
+      "The TRUZZ Fund",
+      17.4
+    ]
+  ],
+  "leaders": [
+    [
+      "Jahmyr Gibbs",
+      "Allen and The Chipmunks",
+      45.7
+    ],
+    [
+      "Chuba Hubbard",
+      "Allen and The Chipmunks",
+      42
+    ],
+    [
+      "Rhamondre Stevenson",
+      "Fernandolorians ",
+      40
+    ],
+    [
+      "DeVonta Smith",
+      "Allen and The Chipmunks",
+      37.5
+    ],
+    [
+      "Javonte Williams",
+      "Watsons Massage Therapist",
+      31.8
+    ],
+    [
+      "Jonathan Taylor",
+      "magg58",
+      31.4
+    ]
+  ],
+  "upcoming": [
+    [
+      8,
+      12
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      3,
+      11
+    ]
+  ],
+  "picks": [
+    {
+      "season": "2027",
+      "round": 1,
+      "original_roster_id": 1,
+      "current_owner_roster_id": 1
+    },
+    {
+      "season": "2027",
+      "round": 1,
+      "original_roster_id": 2,
+      "current_owner_roster_id": 8
+    },
+    {
+      "season": "2027",
+      "round": 1,
+      "original_roster_id": 3,
+      "current_owner_roster_id": 3
+    },
+    {
+      "season": "2027",
+      "round": 1,
+      "original_roster_id": 4,
+      "current_owner_roster_id": 1
+    },
+    {
+      "season": "2027",
+      "round": 1,
+      "original_roster_id": 5,
+      "current_owner_roster_id": 11
+    },
+    {
+      "season": "2027",
+      "round": 1,
+      "original_roster_id": 6,
+      "current_owner_roster_id": 9
+    },
+    {
+      "season": "2027",
+      "round": 1,
+      "original_roster_id": 7,
+      "current_owner_roster_id": 7
+    },
+    {
+      "season": "2027",
+      "round": 1,
+      "original_roster_id": 8,
+      "current_owner_roster_id": 8
+    },
+    {
+      "season": "2027",
+      "round": 1,
+      "original_roster_id": 9,
+      "current_owner_roster_id": 9
+    },
+    {
+      "season": "2027",
+      "round": 1,
+      "original_roster_id": 10,
+      "current_owner_roster_id": 11
+    },
+    {
+      "season": "2027",
+      "round": 1,
+      "original_roster_id": 11,
+      "current_owner_roster_id": 3
+    },
+    {
+      "season": "2027",
+      "round": 1,
+      "original_roster_id": 12,
+      "current_owner_roster_id": 10
+    },
+    {
+      "season": "2027",
+      "round": 2,
+      "original_roster_id": 1,
+      "current_owner_roster_id": 11
+    },
+    {
+      "season": "2027",
+      "round": 2,
+      "original_roster_id": 2,
+      "current_owner_roster_id": 5
+    },
+    {
+      "season": "2027",
+      "round": 2,
+      "original_roster_id": 3,
+      "current_owner_roster_id": 3
+    },
+    {
+      "season": "2027",
+      "round": 2,
+      "original_roster_id": 4,
+      "current_owner_roster_id": 11
+    },
+    {
+      "season": "2027",
+      "round": 2,
+      "original_roster_id": 5,
+      "current_owner_roster_id": 4
+    },
+    {
+      "season": "2027",
+      "round": 2,
+      "original_roster_id": 6,
+      "current_owner_roster_id": 2
+    },
+    {
+      "season": "2027",
+      "round": 2,
+      "original_roster_id": 7,
+      "current_owner_roster_id": 7
+    },
+    {
+      "season": "2027",
+      "round": 2,
+      "original_roster_id": 8,
+      "current_owner_roster_id": 9
+    },
+    {
+      "season": "2027",
+      "round": 2,
+      "original_roster_id": 9,
+      "current_owner_roster_id": 12
+    },
+    {
+      "season": "2027",
+      "round": 2,
+      "original_roster_id": 10,
+      "current_owner_roster_id": 11
+    },
+    {
+      "season": "2027",
+      "round": 2,
+      "original_roster_id": 11,
+      "current_owner_roster_id": 5
+    },
+    {
+      "season": "2027",
+      "round": 2,
+      "original_roster_id": 12,
+      "current_owner_roster_id": 3
+    },
+    {
+      "season": "2027",
+      "round": 3,
+      "original_roster_id": 1,
+      "current_owner_roster_id": 1
+    },
+    {
+      "season": "2027",
+      "round": 3,
+      "original_roster_id": 2,
+      "current_owner_roster_id": 6
+    },
+    {
+      "season": "2027",
+      "round": 3,
+      "original_roster_id": 3,
+      "current_owner_roster_id": 4
+    },
+    {
+      "season": "2027",
+      "round": 3,
+      "original_roster_id": 4,
+      "current_owner_roster_id": 9
+    },
+    {
+      "season": "2027",
+      "round": 3,
+      "original_roster_id": 5,
+      "current_owner_roster_id": 9
+    },
+    {
+      "season": "2027",
+      "round": 3,
+      "original_roster_id": 6,
+      "current_owner_roster_id": 6
+    },
+    {
+      "season": "2027",
+      "round": 3,
+      "original_roster_id": 7,
+      "current_owner_roster_id": 7
+    },
+    {
+      "season": "2027",
+      "round": 3,
+      "original_roster_id": 8,
+      "current_owner_roster_id": 8
+    },
+    {
+      "season": "2027",
+      "round": 3,
+      "original_roster_id": 9,
+      "current_owner_roster_id": 11
+    },
+    {
+      "season": "2027",
+      "round": 3,
+      "original_roster_id": 10,
+      "current_owner_roster_id": 10
+    },
+    {
+      "season": "2027",
+      "round": 3,
+      "original_roster_id": 11,
+      "current_owner_roster_id": 5
+    },
+    {
+      "season": "2027",
+      "round": 3,
+      "original_roster_id": 12,
+      "current_owner_roster_id": 9
+    }
+  ],
+  "odds": {
+    "1": [
+      "100.0%",
+      "0.0%"
+    ],
+    "2": [
+      "0.0%",
+      "0.0%"
+    ],
+    "3": [
+      "100.0%",
+      "0.0%"
+    ],
+    "4": [
+      "0.0%",
+      "0.0%"
+    ],
+    "5": [
+      "0.0%",
+      "0.0%"
+    ],
+    "6": [
+      "100.0%",
+      "100.0%"
+    ],
+    "7": [
+      "0.0%",
+      "0.0%"
+    ],
+    "8": [
+      "100.0%",
+      "0.0%"
+    ],
+    "9": [
+      "99.2%",
+      "0.0%"
+    ],
+    "10": [
+      "0.8%",
+      "0.0%"
+    ],
+    "11": [
+      "0.0%",
+      "0.0%"
+    ],
+    "12": [
+      "100.0%",
+      "100.0%"
+    ]
+  },
+  "bracket": [
+    {
+      "m": 1,
+      "r": 1,
+      "l": null,
+      "w": null,
+      "t1": 3,
+      "t2": 1
+    },
+    {
+      "m": 2,
+      "r": 1,
+      "l": null,
+      "w": null,
+      "t1": 9,
+      "t2": 8
+    },
+    {
+      "m": 3,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 6,
+      "t2": null,
+      "t2_from": {
+        "w": 1
+      }
+    },
+    {
+      "m": 4,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 12,
+      "t2": null,
+      "t2_from": {
+        "w": 2
+      }
+    },
+    {
+      "p": 5,
+      "m": 5,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "l": 2
+      },
+      "t1_from": {
+        "l": 1
+      }
+    },
+    {
+      "p": 1,
+      "m": 6,
+      "r": 3,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "w": 4
+      },
+      "t1_from": {
+        "w": 3
+      }
+    },
+    {
+      "p": 3,
+      "m": 7,
+      "r": 3,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "l": 4
+      },
+      "t1_from": {
+        "l": 3
+      }
+    }
+  ],
+  "consolationBracket": [
+    {
+      "m": 1,
+      "r": 1,
+      "l": null,
+      "w": null,
+      "t1": 11,
+      "t2": 4
+    },
+    {
+      "m": 2,
+      "r": 1,
+      "l": null,
+      "w": null,
+      "t1": 10,
+      "t2": 5
+    },
+    {
+      "m": 3,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 2,
+      "t2": null,
+      "t2_from": {
+        "w": 1
+      }
+    },
+    {
+      "m": 4,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": 7,
+      "t2": null,
+      "t2_from": {
+        "w": 2
+      }
+    },
+    {
+      "m": 5,
+      "p": 5,
+      "r": 2,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "l": 2
+      },
+      "t1_from": {
+        "l": 1
+      }
+    },
+    {
+      "m": 6,
+      "p": 1,
+      "r": 3,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "w": 4
+      },
+      "t1_from": {
+        "w": 3
+      }
+    },
+    {
+      "m": 7,
+      "p": 3,
+      "r": 3,
+      "l": null,
+      "w": null,
+      "t1": null,
+      "t2": null,
+      "t2_from": {
+        "l": 4
+      },
+      "t1_from": {
+        "l": 3
+      }
+    }
+  ],
+  "trades": [],
+  "adds": [
+    [
+      "Mini is a bitch",
+      "DJ Uiagalelei",
+      0
+    ],
+    [
+      "Fernandolorians ",
+      "Mack Hollins",
+      0
+    ],
+    [
+      "Wake Me Up When 2028 Ends",
+      "Cleveland Browns",
+      0
+    ],
+    [
+      "MARVS CARDS ",
+      "Harrison Wallace III",
+      0
+    ]
+  ],
+  "drops": [
+    [
+      "Mini is a bitch",
+      "Jaleel McLaughlin"
+    ],
+    [
+      "Fernandolorians ",
+      "Darius Cooper"
+    ],
+    [
+      "Wake Me Up When 2028 Ends",
+      "Carolina Panthers"
+    ],
+    [
+      "MARVS CARDS ",
+      "Roschon Johnson"
+    ],
+    [
+      "Watsons Massage Therapist",
+      "Detroit Lions"
+    ]
+  ]
+}
