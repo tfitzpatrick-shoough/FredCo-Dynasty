@@ -142,9 +142,11 @@ test("API failure or uncertain timeout is held, re-entry never bills again", asy
 test("reviewed draft remains private until publisher releases it", async () => {
   process.env.OPENAI_API_KEY = "mock";
   try {
+    const expanded = structuredClone(copy);
+    for (const [k,a] of Object.entries(expanded)) if (/^(game|beat|preview)/.test(k)) a.body += " " + Array(65).fill("fixture").join(" ");
     const s = store(),
       queue = [
-        copy,
+        expanded,
         { pass: true, reasons: [], reviewedKeys: Object.keys(copy) },
       ];
     const request = async () =>
