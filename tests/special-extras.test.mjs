@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {specialExtras} from '../lib/special-extras.mjs';
+test('awards use recorded statistics and deduplicate traded players',()=>{const a=specialExtras({teams:[{name:'A',record:{pf:100,w:2,eff:.9},roster:[{id:'1',name:'Player',position:'QB',starterPoints:10}]},{name:'B',record:{pf:200,w:3,eff:.8},roster:[{id:'1',name:'Player',position:'QB',starterPoints:20}]}]});assert.match(a[0].body,/B — 200.00/);assert.equal((a[1].body.match(/<td>Player<\/td>/g)||[]).length,1);assert.match(a[1].body,/20.00/);});

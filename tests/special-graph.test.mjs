@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {weeklyGraph} from '../lib/special-layout.mjs';
+test('weekly graph uses actual scores, results and regular season average',()=>{const html=weeklyGraph({id:1},{games:[{w:1,a:1,b:2,pa:123.45,pb:100,reg:true},{w:2,a:2,b:1,pa:150,pb:100,reg:true},{w:17,a:1,b:2,pa:160,pb:120,reg:false}]});for(const x of ['123.45','100.00','160.00','111.72','High W1','Low W2','>W<','>L<','POSTSEASON'])assert.ok(html.includes(x),x);});
