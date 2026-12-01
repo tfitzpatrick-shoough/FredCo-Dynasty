@@ -36,3 +36,4 @@ Install Node.js 22 LTS and use the Netlify CLI on the extracted project director
 ## Included tests
 
 `npm test`: seven tests for archive reconciliation, EST/EDT timing, completed-week refresh, rejection of invalid roster totals, provisional live feed, historical playoff completion, verified renewal discovery. `npm run build`: function syntax checks. Browser: all 13 sections tested with a mocked W12 snapshot, live W13 box scores, report links, offline and error fallback, and mobile overflow. No live production secrets included.
+Editorial engine configuration updated December 1, 2026.
