@@ -14,3 +14,7 @@
   for = "/index.html"
   [headers.values]
     Cache-Control = "public, max-age=300, must-revalidate"
+
+[functions."editor-background"]
+  included_files = ["editorial/CHARTER.md", "editorial/DESK.md"]
+  external_node_modules = ["@sparticuz/chromium", "playwright-core", "pdf-lib"]

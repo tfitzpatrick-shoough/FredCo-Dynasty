@@ -1,1 +1,19 @@
-{"name":"fredco-dynasty-hq","version":"2.1.0","private":true,"type":"module","engines":{"node":">=22"},"dependencies":{"@netlify/blobs":"11.1.7"},"scripts":{"test":"node --test tests/*.test.mjs","build":"node --check netlify/functions/sync.mjs && node --check netlify/functions/league-data.mjs && node --check netlify/functions/live.mjs && node --check netlify/functions/report.mjs && node --check lib/specials.mjs"}}
+{
+  "name": "fredco-dynasty-hq",
+  "version": "2.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@netlify/blobs": "11.1.7",
+    "@sparticuz/chromium": "158.0.0",
+    "pdf-lib": "1.17.1",
+    "playwright-core": "1.65.1"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "build": "node --check netlify/functions/sync.mjs && node --check netlify/functions/league-data.mjs && node --check netlify/functions/live.mjs && node --check netlify/functions/report.mjs && node --check lib/specials.mjs && node --check netlify/functions/editor-background.mjs && node --check scripts/correction.mjs && node --check lib/editor-job.mjs"
+  }
+}
